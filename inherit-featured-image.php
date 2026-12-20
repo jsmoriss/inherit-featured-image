@@ -44,7 +44,7 @@ if ( ! class_exists( 'InheritFeaturedImage' ) ) {
 			add_filter( 'update_post_metadata', array( __CLASS__, 'update_post_metadata' ), 10000, 5 );
 		}
 
-		public static function &get_instance() {
+		public static function get_instance() {
 
 			if ( null === self::$instance ) {
 
